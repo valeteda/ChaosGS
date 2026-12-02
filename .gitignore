@@ -1,2 +1,12 @@
 __pycache__/
 *.pyc
+data/*
+!data/santafe/
+results/
+experiments/**/results/
+experiments/fast/libfitlocal.so
+experiments/fast/tests/out/
+experiments/polyprop/work/
+highdim/results/
+highdim/data/*
+!highdim/data/pendulum_*.npz

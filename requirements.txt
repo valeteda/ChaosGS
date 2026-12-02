@@ -1,0 +1,8 @@
+numpy
+scipy
+scikit-learn
+numba            # chaos_data_extra.py (Mackey-Glass, Chua, KS generators)
+threadpoolctl
+torch            # neural baselines (baselines_flows.py, nn_gpu.py, baselines_neural.py, ...)
+lightgbm         # boosted-tree baseline (experiments/extra_baselines)
+pysindy          # SINDy baseline (highdim/sindy_flows.py)

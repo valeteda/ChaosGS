@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the papers below."
+title: "CGS: chaos Gaussian splatting"
+type: software
+authors:
+  - family-names: Valete
+    given-names: D. O.
+    affiliation: "São Carlos Institute of Physics, University of São Paulo"
+  - family-names: Travieso
+    given-names: G.
+    affiliation: "São Carlos Institute of Physics, University of São Paulo"
+  - family-names: Bruno
+    given-names: O. M.
+    affiliation: "São Carlos Institute of Physics, University of São Paulo"
+repository-code: "https://github.com/valeteda/ChaosGS"
+license: MIT
+keywords:
+  - chaotic time series
+  - forecasting
+  - Gaussian splatting
+  - nonlinear dynamics
+preferred-citation:
+  type: article
+  title: "Chaos Gaussian Splatting: Polynomial Regression with Gaussian Splats for Forecasting Chaotic Maps with Gradient Discontinuities"
+  authors:
+    - family-names: Valete
+      given-names: D. O.
+    - family-names: Travieso
+      given-names: G.
+    - family-names: Bruno
+      given-names: O. M.
+  year: 2026
+references:
+  - type: article
+    title: "Chaos Gaussian splatting for forecasting high-dimensional chaotic maps"
+    authors:
+      - family-names: Valete
+        given-names: D. O.
+      - family-names: Travieso
+        given-names: G.
+      - family-names: Bruno
+        given-names: O. M.
+    year: 2026

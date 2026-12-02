@@ -1,0 +1,5 @@
+tests/cases/
+tests/out/*.npy
+*.so
+*.prof
+__pycache__/
