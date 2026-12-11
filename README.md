@@ -26,6 +26,7 @@ To cite it, use `CITATION.cff` (GitHub's "Cite this repository" button). Licence
 | `highdim/lolimot_hd.py`, `sindy_flows.py`, `nn_gpu.py`, `lattice_esn.py`, `baselines_*.py` | the second paper's baselines: LOLIMOT, SINDy, a GPU network, parallel reservoirs, FNO, Panda, TimeGS |
 | `data/santafe/`, `highdim/data/` | the Santa Fe laser series and the multi-arm pendulum series (Kaheman et al. 2022, Zenodo 6633719, CC BY 4.0); every other series is generated on first use |
 | `preregistration/` | the first paper's pre-registration record: the protocols, the code as frozen before the fresh confirmation, the record of every variant tried, and a script that compares the frozen code with this repository's (`preregistration/README.md`) |
+| `highdim/preregistration/` | the second paper's pre-registration record: the protocols and declared extensions, the code as frozen at each of its four freeze commits, and a script that compares it with this repository's (`highdim/preregistration/PROVENANCE.md`) |
 
 ## Installing
 

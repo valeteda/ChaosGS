@@ -1,0 +1,4 @@
+# Frozen files edited after the freeze. Columns: hash of the file as it is here, hash recorded at the freeze, path.
+# highdim/additive_cml.py (all four freezes): the first docstring line was shortened (a development branch name
+# was removed); no other change. compare_with_frozen.py reports these files as edited, not as matching.
+3702eb313f7dd52e38c5f76bbcd97e7b493bbc4e e47f3760c16790c634cc480f81c56c6f5fb66bd1 highdim/additive_cml.py

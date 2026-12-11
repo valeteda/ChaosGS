@@ -1,0 +1,26 @@
+# where files of the development repository are in this one: old path (or folder), new path
+baselines_flows.py src/baselines_flows.py
+baselines_local.py src/baselines_local.py
+bench_common.py src/bench_common.py
+budget_data.py src/budget_data.py
+chaos_data.py src/chaos_data.py
+chaos_data_extra.py src/chaos_data_extra.py
+chaos_data_flows.py src/chaos_data_flows.py
+chaos_data_lorenz96.py src/chaos_data_lorenz96.py
+gscn.py src/gscn.py
+hard_baselines.py src/hard_baselines.py
+hard_data.py src/hard_data.py
+heldout_data.py src/heldout_data.py
+linsolve.py src/linsolve.py
+polyprop_lite.py src/polyprop_lite.py
+run_benchmark.py src/run_benchmark.py
+run_benchmark_flows.py src/run_benchmark_flows.py
+run_benchmark_series.py src/run_benchmark_series.py
+run_hard_benchmark.py src/run_hard_benchmark.py
+run_heldout.py src/run_heldout.py
+run_learning_curve.py src/run_learning_curve.py
+run_local_reservoir_baselines.py src/run_local_reservoir_baselines.py
+run_lorenz96_benchmark.py src/run_lorenz96_benchmark.py
+vpt_eval.py src/vpt_eval.py
+probes/probe_candidate.py src/probe_candidate.py
+prototypes/kinked_splats.py src/kinked_splats.py
